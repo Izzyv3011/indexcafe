@@ -1,0 +1,187 @@
+/* === Typography === */
+
+body {
+  color: black;
+  font-size: 10pt;
+  line-height: 14pt;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+#logo h1 {
+  font-family: "Arial", sans-serif;
+  color: black;
+}
+
+#navigation a {
+  font-family: Arial, sans-serif;
+  font-size: 12pt;
+  text-decoration: none;
+    color: black;
+    margin: 0 15px;
+}
+
+h2 {
+  font-family: Arial, sans-serif;
+  font-size: 20pt;
+}
+
+footer {
+  font-family: Arial, sans-serif;
+  font-size: 10pt;
+  
+}
+
+/* === Backgrounds === */
+
+body {
+  background-color: #e9e9e9;
+}
+
+#container {
+  background-color: white;
+  margin: auto;
+  max-width: 1000px;
+}
+
+/* === Header === */
+header {
+ display: grid;
+ grid-template-columns: 1fr 4fr 1fr;
+ align-items: center;
+ background-color: #e3a65c;
+ padding: 15px;
+}
+
+#navigation {
+  text-align: center;
+}
+
+#menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+  text-align: right;
+}
+
+
+/* === images === */
+
+#hero img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* === Hours === */
+
+#hours {
+    text-align: center;
+    background-color:#e8ded1 ;
+    padding: 30px;
+
+}
+
+#hours h3 {
+    margin-top: 20px;
+}
+
+/* Story Section */
+
+#story {
+    display: flex;
+    gap: 30px; /* tighter spacing */
+    align-items: center;
+
+    background-color: #a8c3b1;
+    padding: 40px;
+    margin: 40px auto;
+
+    border-radius: 20px;
+    max-width: 850px; /* THIS is what makes it match wireframe */
+}
+
+#story-text {
+  flex: 1;
+}
+
+#story-text h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+#story-text p {
+  line-height: 1.6;
+}
+
+#story-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+#story-image img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 15px;
+}
+
+/* === Footer === */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#8c6f5a;
+    padding: 20px;
+    color: white;
+}
+
+#socials i {
+    margin-left: 15px;
+    font-size: 18px;
+}
+/* === Menu Page === */
+
+#menu-page {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#menu-title {
+  font-size: 60px;
+  margin-bottom: 40px;
+}
+
+#menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.menu-item {
+  background-color:white;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+
+}
+
+.menu-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.menu-item p {
+  margin: 10px;
+  font-size: 14pt;
+}
+
+.menu-item:hover {
+  transform: scale(1.03);
+  transition: 0.2s;
+}
